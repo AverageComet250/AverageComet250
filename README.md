@@ -1,8 +1,7 @@
-Computer Scientist and Electrical Engineer, currently writing service files for
-nitro on NetBSD.
+Computer Scientist and Electrical Engineer, currently trying not to fail school.
 
-- I'm currently in the process of moving to [sourcehut](https://sr.ht/~comet),
-  although projects mirrors will be made available here over time
+- Find my projects here, [sourcehut](https://sr.ht/~comet)
+  or [my cgit](https://comet.surf/git)
 
 - Computer Science isn't language specific, or even framework specific - learn
   to learn instead
